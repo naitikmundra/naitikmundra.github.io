@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>OAS: Oscillatory Arrest System, stopping runaway trains and vehicles</title>
+<meta name="claude:search" content="A simple explainer of the Oscillatory Arrest System (OAS), a long U-shaped emergency path that uses gravity and oscillation to stop trains or road vehicles with brake failure. It has a railway section (ORRAS) and a highway section (OHRAS), each with a video link.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef1f3;--ink:#17222b;--card:#fff;--sign:#ffc61a;--rail:#1f4e6b;--road:#2f3438;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#11181e;--ink:#e8eef2;--card:#1a242c}}
+:root[data-theme="dark"]{--bg:#11181e;--ink:#e8eef2;--card:#1a242c}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 Barlow,system-ui,sans-serif}
+header,section{max-width:720px;margin:0 auto;padding:40px 22px}
+h1,h2{font-family:'Barlow Condensed',Impact,sans-serif;line-height:1.05;margin:0 0 12px}
+h1{font-size:clamp(42px,9vw,68px)}h2{font-size:38px}
+header svg{width:100%;margin-top:18px}
+nav a{display:inline-block;margin:8px 8px 0 0;padding:8px 18px;background:var(--sign);color:#17222b;text-decoration:none;font-weight:600;border-radius:4px}
+.band{padding:14px 22px;color:#fff;border-radius:8px 8px 0 0;background:var(--rail)}
+.road .band{background:var(--road);border-bottom:6px dashed var(--sign)}
+.band h2{margin:0}
+.body{background:var(--card);padding:8px 22px 26px;border-radius:0 0 8px 8px}
+li{margin-bottom:12px}
+.note{border-left:5px solid var(--sign);padding:4px 16px}
+.video{display:flex;align-items:center;gap:16px;margin-top:24px;padding:18px;background:#17222b;color:#fff;text-decoration:none;border-radius:8px;font-weight:600}
+.video span{background:#e62117;border-radius:8px;padding:8px 18px}
+.video-container {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.video-container iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+a:focus-visible{outline:3px solid var(--sign);outline-offset:3px}
+
+</style>
+</head>
+<body>
+<header>
+<h1>Oscillatory Arrest System (OAS)</h1>
+<p><strong>Emergency stopping through oscillation and gravity</strong></p>
+<p><time datetime="2026-12-31">31 December 2026 by Naitik Mundra</time></p>
+<p>OAS is a concept for a long, gentle U-shaped emergency path. A train or vehicle that cannot brake rolls up one side, rolls back up the other, and slows with every swing.</p>
+<nav><a href="#rail">Railway</a><a href="#road">Highway</a></nav>
+<svg viewBox="0 0 700 170" role="img" aria-label="A wide U-shaped path with a vehicle resting at the bottom">
+<path d="M10 20C180 20 190 140 300 140H400C510 140 520 20 690 20" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
+<g fill="#ffc61a"><rect x="300" y="108" width="30" height="24" rx="5"/><rect x="335" y="108" width="30" height="24" rx="5"/><rect x="370" y="108" width="30" height="24" rx="5"/></g>
+</svg>
+</header>
+
+<section id="rail">
+<div class="band"><h2>ORRAS: Oscillatory Railway Runaway Arrest System</h2></div>
+<div class="body">
+<p>ORRAS is designed to help stop a train whose brakes have failed.</p>
+<ol>
+<li>The train is switched from the main line onto a separate emergency track. Once the whole train is on it, the switch closes behind.</li>
+<li>The train climbs the first slope, and gravity slows it down.</li>
+<li>If it stops and starts rolling back, it runs down and climbs the opposite slope.</li>
+<li>It keeps swinging between the two slopes. Rolling and air resistance take away energy each time, until the train stops.</li>
+<li>If the train cannot stop on the first slope, the end of that slope connects back to the main track. Another stopping method is then needed, and the line ahead must be kept clear.</li>
+</ol>
+<p class="note">This is a concept. Safe slopes, curves, coach forces and switching speeds must be studied and tested first.</p>
+<div class="video-container">
+  <iframe
+    src="https://www.youtube.com/embed/RAILWAY_VIDEO_ID"
+    title="ORRAS - Oscillatory Railway Runaway Arrest System"
+    allowfullscreen
+    loading="lazy">
+  </iframe>
+</div>
+</div>
+</section>
+
+<section id="road" class="road">
+<div class="band"><h2>OHRAS: Oscillatory Highway Runaway Arrest System</h2></div>
+<div class="body">
+<p>The same idea can be used on highways, with a slope on each side to bring a vehicle with break faliure to a stop gradually and avoid a sudden, harsh halt.</p>
+<ol>
+<li>The vehicle takes a dedicated emergency exit and climbs the first slope.</li>
+<li>If it does not stop on the first slope, the track guides it back towards the highway.</li>
+<li>If it stops and starts rolling backwards, it enters the opposite slope.</li>
+<li>It climbs, rolls back and repeats. Rolling resistance and other natural forces use up energy until it stops.</li>
+</ol>
+<p><strong>Why it could be better than ordinary gravel beds:</strong> OHRAS is designed for light vehicles such as normal cars as well as heavy ones, and aims to slow them all gently.</p>
+<p class="note">This advantage still needs testing. A vehicle rolling backwards without brakes must be held safely in its path by guide walls or barriers, and traffic at the return point must be controlled.</p>
+<div class="video-container">
+  <iframe
+    src="https://www.youtube.com/embed/HIGHWAY_VIDEO_ID"
+    title="OHRAS - Oscillatory Highway Runaway Arrest System"
+    allowfullscreen
+    loading="lazy">
+  </iframe>
+</div>
+</div>
+</section>
+</body>
+</html>
